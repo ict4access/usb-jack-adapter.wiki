@@ -15,14 +15,14 @@ For Android devices you should also get a OTG cable, or Lighning cable adapter f
 ## The connections
 ***
 Check image for pin connections:
-![Arduino Micro with 2 jack inputs](/usbAdapter.png)
+[[https://github.com/username/repository/blob/master/img/octocat.png|alt=Arduino Micro with 2 jack inputs]]
 
 ## The programming
 ***
-* 1. Download & Install [Arduino IDE] (https://www.arduino.cc/en/Main/Software)
-* 2. Connect the board to a USB computer port (use USB to micro USB cable)
-* 3. On Arduino IDE select proper Board (e.g. Tools -> Board -> Arduino Micro) and proper Port (e.g. COMXX Arduino Micro)
-* 4. Load the project code to Arduino (open wiredKeyCode.ino and click upload icon)
-* 5. Enjoy
+* Download & Install [Arduino IDE] (https://www.arduino.cc/en/Main/Software)
+* Connect the board to a USB computer port (use USB to micro USB cable)
+* On Arduino IDE select proper Board (e.g. Tools -> Board -> Arduino Micro) and proper Port (e.g. COMXX Arduino Micro)
+* Load the project code to Arduino (open wiredKeyCode.ino and click upload icon)
+* Enjoy
 
 In order to test adapter please conect a jack switch and create a new button for Switch Control or Switch Access and test.
