@@ -15,7 +15,7 @@ For Android devices you should also get a OTG cable, or Lighning cable adapter f
 ## The connections
 ***
 Check image for pin connections:
-[[https://github.com/username/repository/blob/master/img/octocat.png|alt=Arduino Micro with 2 jack inputs]]
+[[https://github.com/ict4access/usb-jack-adapter/blob/3f81b37d14bb23f861ad020608866b17c7b2f298/usbAdapter.png|alt=Arduino Micro with 2 jack inputs]]
 
 ## The programming
 ***
